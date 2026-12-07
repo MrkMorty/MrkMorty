@@ -19,7 +19,7 @@
 ## Contact
 
 - Telegram — [@MrkMorty](https://t.me/MrkMorty) — отвечаю быстрее всего
-- Email — [MrkMorty@gmail.com](mailto:MrkMorty@gmail.com)
+- Email — [MrkMorty@gmail.com](mail:MrkMorty@gmail.com)
 - Portfolio — [MrkMorty.github.io](https://MrkMorty.github.io)
 - GitHub — [@MrkMorty](https://github.com/MrkMorty)
 
