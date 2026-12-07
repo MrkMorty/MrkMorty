@@ -1,16 +1,26 @@
-## Hi i'm MrkMorty 👋
-- 🔭 I’m currently working on IT
-<!--
-**MrkMorty/MrkMorty** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 😎 Никита Чухлат MrkMorty
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Разработчик · студент**
+
+Привет, я Никита Чухлат — начинающий ИТ-специалист из Города Калининград. Учусь на РПО, 
+параллельно собираю пет-проекты: веб-интерфейсы, Telegram-боты и небольшие инструменты. 
+Мне нравится доводить вещи до рабочего состояния, а не бросать на середине.
+
+## What I do
+
+| Area | Scope |
+|---|---|
+| Development | Фронтенд на HTML/CSS/JS, простые бэкенды, Telegram-боты. |
+| Design | Макеты в Figma, тёмные темы, адаптив. |
+| Infrastructure | Git, GitHub Pages, деплой статики. |
+| AI tools | Использую LLM в работе: генерация кода, проверка, ревью. |
+
+## Contact
+
+- Telegram — [@MrkMorty](https://t.me/MrkMorty) — отвечаю быстрее всего
+- Email — [MrkMorty@gmail.com](mailto:MrkMorty@gmail.com)
+- Portfolio — [MrkMorty.github.io](https://MrkMorty.github.io)
+- GitHub — [@MrkMorty](https://github.com/MrkMorty)
+
+Сначала то, что работает, потом красивое.
