@@ -20,7 +20,7 @@
 
 - Telegram — [@MrkMorty](https://t.me/MrkMorty) — отвечаю быстрее всего
 - Email — [MrkMorty@gmail.com](mailto:MrkMorty@gmail.com)
-- Portfolio — [MrkMorty.github.io](https://MrkMorty.github.io)
+- Portfolio — https://mrkmorty.github.io/portfolio/
 - GitHub — [@MrkMorty](https://github.com/MrkMorty)
 
 Сначала то, что работает, потом красивое.
